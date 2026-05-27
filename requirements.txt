@@ -1,0 +1,9 @@
+fastapi
+nicegui
+sqlalchemy
+passlib
+bcrypt
+pyjwt
+opencv-python
+face-recognition
+numpy
